@@ -65,7 +65,7 @@ The internal audit population was reused during research, so these numbers shoul
 
 ## Synthetic illustration
 
-![Matched synthetic AR(1) paths and their residual-based change indicators, with the change occurring at online step 48](figures/synthetic-variance-shift.png)
+![Matched synthetic AR(1) paths and their residual-based change indicators, with the change occurring at online step 48](synthetic-variance-shift.png)
 
 Two simulated AR(1) paths have the same historical data and innovation sequence. One undergoes an increase in innovation volatility at online step 48. The standardised residuals and rolling squared Gaussianised residual statistic illustrate how change evidence becomes visible after the break. The paths are identical before the break, and all shown features are computed causally.
 
